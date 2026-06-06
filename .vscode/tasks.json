@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "開啟 Chrome 測試插件",
+            "type": "shell",
+            "command": "start chrome --load-extension=\"${workspaceFolder}\" --user-data-dir=\"${workspaceFolder}/temp_profile\"",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "開啟 Edge 測試插件",
+            "type": "shell",
+            "command": "start msedge --load-extension=\"${workspaceFolder}\" --user-data-dir=\"${workspaceFolder}/temp_profile\"",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}

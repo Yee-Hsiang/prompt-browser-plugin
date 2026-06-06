@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt4Merry",
+  "version": "1.0",
+  "description": "提供給美律同仁提示詞範本的瀏覽器擴充功能，方便快速查找和使用各種提示詞。",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "48": "images/icon-48.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "permissions": ["contextMenus", "sidePanel", "activeTab", "scripting", "clipboardWrite"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "commands": {
+    "_execute_side_panel_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "開啟提示詞範本瀏覽器側邊欄"
+    }
+  }
+}
